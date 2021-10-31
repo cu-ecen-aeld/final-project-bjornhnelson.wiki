@@ -1,7 +1,7 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
-| Sprint 1 | ❌ | Bjorn Nelson | ---- |
+| Sprint 1 | ❌ | Bjorn Nelson | [Yocto setup on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/1)
 | Sprint 1 | ❌ | Mehul Patel | ---- |
 
 # Status Icons
