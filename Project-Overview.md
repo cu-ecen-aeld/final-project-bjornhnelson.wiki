@@ -25,6 +25,8 @@ We will use Yocto as a target build system for both the server and client.
 * Camera driver
 * Client - server code between Raspberry Pi boards
 * MQTT protocol
+* IPC - Interprocess communication - message queue
+* Sensor Interfacing - Raspberry Pi using I2C Driver implmentation
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
