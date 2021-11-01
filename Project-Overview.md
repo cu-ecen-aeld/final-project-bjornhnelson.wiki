@@ -38,11 +38,11 @@ We will use Buildroot as a target build system for the server board and Yocto as
 # Source Code Organization
 Three repositories will be used to host project code.
 
-Buildroot repository with associated server code will be hosted at [https://github.com/cu-ecen-aeld/final-project-bjornhnelson]
+Buildroot repository with associated server code will be hosted [here](https://github.com/cu-ecen-aeld/final-project-bjornhnelson)
 
-Yocto repository with associated client code will be hosted at [https://github.com/cu-ecen-aeld/final-project-MehulCUB]
+Yocto repository with associated client code will be hosted [here](https://github.com/cu-ecen-aeld/final-project-MehulCUB)
 
-Additional code will be hosted at [https://github.com/cu-ecen-aeld/final-project-support-bjorn-mehul]
+Additional code will be hosted [here](https://github.com/cu-ecen-aeld/final-project-support-bjorn-mehul)
 
 # Group Overview
 The planned division of work between team members is described below, which is subject to change during development
