@@ -1,8 +1,8 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
-| Sprint 1 | ❌ | Bjorn Nelson | [Buildroot setup on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/2)
-| Sprint 1 | ❌ | Mehul Patel | ---- |
+| Sprint 1 | ❌ | Bjorn Nelson | [Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/2)
+| Sprint 1 | ❌ | Mehul Patel | [Yocto setup on Raspberry Pi client](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/3) |
 
 # Status Icons
 
