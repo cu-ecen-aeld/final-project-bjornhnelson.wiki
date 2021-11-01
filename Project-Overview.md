@@ -1,12 +1,15 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+## Project Definition:
+Buildroot and Yocto are tools that can build a Linux image for various types of embedded systems. We will be developing a home security system that captures photos and measures temperature, pressure, and humidity within a room. Data readings will be transferred from client to server, using either socket communication or the MQTT protocol.
+ 
+## Goals and Motivation:
+The goal of the project is to implement client-server communication for realtime BME280 sensor data between Raspberry Pi boards. Integration of a camera module with image processing specified by the user will also be part of the overall system. The motivation of the project is to interface device drivers using both Buildroot and Yocto, as well as explore the tradeoffs between socket communication vs. the MQTT protocol.
 
+## Block Diagram
+![Block Diagram](TBD)
 
 # Target Build System
-We will use Yocto as a target build system for both the server and client.
+We will use Buildroot as a target build system for the server board and Yocto as a target build system for the client board.
 
 # Hardware Platform
 * Raspberry Pi 3B / 4
@@ -18,40 +21,41 @@ We will use Yocto as a target build system for both the server and client.
 * [MQTT messaging protocol](https://mqtt.org/)
 
 # Previously Discussed Content
-* Socket code from Assignment 6
+* Socket code from various assignments
+* Buildroot setup scripts from Assignment 5
 * Yocto setup scripts from Assignment 6
 
 # New Content
 * Camera driver
 * Client - server code between Raspberry Pi boards
-* MQTT protocol
+* MQTT protocol (alternative to socket programs)
 * IPC - Interprocess communication - message queue
-* Sensor Interfacing - Raspberry Pi using I2C Driver implmentation
+* Sensor Interfacing - Raspberry Pi using I2C Driver implementation
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+* Nothing at this point, will update this section if changes occur
 
 # Source Code Organization
-TBD: Modify the content below:
+Three repositories will be used to host project code.
 
-Yocto Repository will be hosted at [TBD]
+Buildroot repository with associated server code will be hosted at [https://github.com/cu-ecen-aeld/final-project-bjornhnelson]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Yocto repository with associated client code will be hosted at [https://github.com/cu-ecen-aeld/final-project-MehulCUB]
 
-We request X additional repositories for application Y and Z.
+Additional code will be hosted at [https://github.com/cu-ecen-aeld/final-project-support-bjorn-mehul]
 
 # Group Overview
-The division of work between team members is described below.
+The planned division of work between team members is described below, which is subject to change during development
 
 ## Team project members:
 * Bjorn Nelson:
-  * Yocto setup for server
+  * Buildroot setup for server
   * Camera driver, image processing
-  * MQTT integration
+  * client-server communication, MQTT integration
 * Mehul Patel:
   * Yocto setup for client
   * BME280 sensor calibration, I2C/UART interfacing
-  * MQTT integration
+  * client-server communication, MQTT integration
 
 # Schedule Page
 [Link to schedule](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/wiki/Schedule-Page)
