@@ -14,7 +14,7 @@ We will use Buildroot as a target build system for the server board and Yocto as
 # Hardware Platform
 * Raspberry Pi 3B / 4
 * BME280 sensor
-* Raspberry Pi Camera Module V2 or Logitech Webcam (will test with both before selecting component)
+* Raspberry Pi Camera Module V2
 
 # Open Source Projects Used
 * [Raspberry Pi platform documentation](https://www.raspberrypi.com/documentation/)
