@@ -1,8 +1,9 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
-| Sprint 1 | ❌ | Bjorn Nelson | [Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/2)
-| Sprint 1 | ❌ | Mehul Patel | [Yocto setup on Raspberry Pi client](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/3) |
+| Sprint 1 | :heavy_check_mark: | Bjorn Nelson | [Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/2)
+| Sprint 1 | :heavy_check_mark: | Bjorn Nelson | [Camera Module Setup](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/3)
+| Sprint 1 | :heavy_plus_sign: | Mehul Patel | [Yocto setup on Raspberry Pi client](UPDATE LINK) |
 
 # Status Icons
 
