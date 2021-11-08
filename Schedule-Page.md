@@ -3,7 +3,9 @@
 | ---------------- | ------ | ----- | ---------- |
 | Sprint 1 | :heavy_check_mark: | Bjorn Nelson | [Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/2)
 | Sprint 1 | :heavy_check_mark: | Bjorn Nelson | [Camera Module Setup](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/3)
-| Sprint 1 | :heavy_plus_sign: | Mehul Patel | [Yocto setup on Raspberry Pi client](UPDATE LINK) |
+| Sprint 1 | :heavy_plus_sign: | Mehul Patel | [Yocto setup on Raspberry Pi client](LINK TBD) |
+| Sprint 2 | :x: | Bjorn Nelson | [MQTT setup on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/4)
+| Sprint 2 | :x: | Mehul Patel | [TBD](LINK TBD)
 
 # Status Icons
 
