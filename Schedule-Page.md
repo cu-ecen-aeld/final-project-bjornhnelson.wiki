@@ -7,6 +7,7 @@
 | Sprint 2 | :x: | Bjorn Nelson | [MQTT setup on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/4)
 | Sprint 2 | :heavy_plus_sign: | Mehul Patel | [UART Test code](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/2)
 | Sprint 2 | :heavy_plus_sign: | Mehul Patel | [UART driver](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/2)
+| Sprint 2 | :heavy_plus_sign: | Mehul Patel | [I2C driver](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
 
 # Status Icons
 
