@@ -9,6 +9,8 @@
 | Sprint 2 | :heavy_check_mark: | Mehul Patel | [UART Test code](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/2)
 | Sprint 2 | :heavy_plus_sign: | Mehul Patel | [BME 280 Sensor Interfacing on MSP432](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/2)
 | Sprint 2 | :heavy_plus_sign: | Mehul Patel | [I2C driver](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
+| Sprint 3 | :x: | Bjorn Nelson | [Data Acquisition & Display](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/6)
+
 
 # Status Icons
 
