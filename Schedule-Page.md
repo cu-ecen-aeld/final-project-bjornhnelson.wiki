@@ -7,7 +7,7 @@
 | Sprint 2 | :heavy_check_mark: | Bjorn Nelson | [MQTT setup on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/4)
 | Sprint 2 | :heavy_check_mark: | Bjorn Nelson | [Testing Camera Modes](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/5)
 | Sprint 2 | :heavy_check_mark:  | Mehul Patel | [BME 280 Sensor Interfacing on MSP432](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/2)
-| Sprint 2 | :heavy_check_mark: | Mehul Patel | [UART Test code](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
+| Sprint 2 | Task Dropped | Mehul Patel | [UART Test code](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
 | Sprint 2 | :heavy_plus_sign: | Mehul Patel | [BME280 Sensor Interfacing on Raspberry PI](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
 | Sprint 3 | :x: | Bjorn Nelson | [Data Acquisition & Display](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/6)
 | Sprint 3 | :x: | Mehul Patel | [I2C driver](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
