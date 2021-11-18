@@ -10,7 +10,7 @@
 | Sprint 2 | :heavy_check_mark: | Mehul Patel | [BME 280 Sensor Interfacing on MSP432](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/2)
 | Sprint 2 | :heavy_plus_sign: | Mehul Patel | [BME 280 Sensor Interfacing on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4#issue-1053260979)
 | Sprint 3 | :x: | Bjorn Nelson | [Data Acquisition & Display](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/6)
-| Sprint 3 | :x: | Mehul Patel | [I2C driver](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4#issue-1053260979)
+| Sprint 3 | :x: | Mehul Patel | [MQTT Setup for Subscriber on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4#issue-1053260979)
 
 
 # Status Icons
