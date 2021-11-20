@@ -9,7 +9,7 @@ Motivation
 The motivation of the project is to interface device drivers using both Buildroot and Yocto, as well as explore communication using the MQTT protocol.
 
 ## Block Diagram
-![Block Diagram](https://github.com/cu-ecen-aeld/final-project-MehulCUB/blob/master/Project_files/block_diagram.png)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-MehulCUB/blob/master/Project_files/AESD_Updated_Block_dia.png)
 
 # Target Build System
 We will use Buildroot as a target build system for the server board and Yocto as a target build system for the client board.
