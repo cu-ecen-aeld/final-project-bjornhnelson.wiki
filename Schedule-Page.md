@@ -10,7 +10,7 @@
 | Sprint 2 | Task dropped | Mehul Patel | [Linux UART Driver implementation](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
 | Sprint 2 | :heavy_plus_sign: | Mehul Patel | [BME 280 Sensor Interfacing on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4#issue-1053260979)
 | Sprint 3 | :x: | Bjorn Nelson | [Data Acquisition & Display](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/6)
-| Sprint 3 |:heavy_plus_sign:| Mehul | [MQTT Setup for Subscriber on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4#issue-1053260979)
+| Sprint 3 |:heavy_plus_sign:| Mehul | [MQTT Setup for Subscriber on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/6#issue-1057783717)
 
 
 # Status Icons
