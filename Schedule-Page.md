@@ -9,7 +9,9 @@
 | Sprint 2 | :heavy_check_mark: | Mehul Patel | [SSH and wifi setup for Raspberry Pi on Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/7#issue-1059240515)
 | Sprint 2 | :heavy_check_mark: | Mehul Patel | [BME 280 Sensor Interfacing on MSP432](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/2)
 | Sprint 2 | Task dropped | Mehul Patel | [Linux UART Driver implementation](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
-| Sprint 3 | :heavy_plus_sign: | Mehul Patel | [BME 280 Sensor Interfacing on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4#issue-1053260979)
+
+| Sprint 2 | Task dropped | Mehul Patel | [UART communication between Raspberry Pi and MSP432](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
+| Sprint 3 | :heavy_plus_sign: | Mehul Patel | [BME 280 Sensor Interfacing on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4)
 | Sprint 3 | :x: | Bjorn Nelson | [Data Acquisition & Display](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/6)
 | Sprint 3 |:heavy_plus_sign:| Mehul | [MQTT Setup for Subscriber on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/6#issue-1057783717)
 | Sprint 3 |:heavy_plus_sign:| Bjorn & Mehul | [Intgration of systems and Communication between MQTT publisher and subscriber](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/6#issue-1057783717)
