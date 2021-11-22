@@ -17,7 +17,7 @@ Pre-Demo Tasks
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
 | Sprint 4 | :heavy_plus_sign: | Bjorn Nelson | [Data Acquisition & Display](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/6)
-| Sprint 4 |:heavy_plus_sign:| Bjorn & Mehul | [Integration of systems and Communication between MQTT publisher and subscriber](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/6#issue-1057783717)
+| Sprint 4 |:heavy_plus_sign:| Mehul Patel | [Integration of systems and Communication between MQTT publisher and subscriber](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/12)
 
 
 # Status Icons
