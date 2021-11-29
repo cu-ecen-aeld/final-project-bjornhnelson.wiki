@@ -11,6 +11,7 @@
 | Sprint 2 | :heavy_check_mark:  | Mehul Patel | [UART Driver Support for Rasberry PI](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
 | Sprint 2 | Task dropped | Mehul Patel | [UART communication between Raspberry Pi and MSP432](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/3)
 | Sprint 3 | :heavy_check_mark: | Bjorn Nelson | [MQTT / Yocto Build Issues on Raspberry Pi Client](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/7)
+| Sprint 3 | :heavy_check_mark: | Mehul Patel | [BME 280 Sensor Interfacing on Raspberry Pi on Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/4)
 | Sprint 3 | :heavy_check_mark: | Mehul Patel | [Adding Support for GUI in Yocto on Raspberry Pi4](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/13)
 
 Pre-Demo Tasks
