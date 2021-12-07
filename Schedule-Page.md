@@ -18,8 +18,8 @@ Pre-Demo Tasks
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
 | Sprint 4 | :heavy_check_mark: | Bjorn Nelson | [Data Acquisition & Display](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/issues/6)
-| Sprint 4 | :heavy_check_mark:  | Mehul Patel &  Bjorn Nelson| [MQTT Setup for Subscriber on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/6)
-| Sprint 4 |:heavy_check_mark:| Mehul Patel &  Bjorn Nelson | [Integration of systems and Communication between MQTT publisher and subscriber](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/12)
+| Sprint 4 | :heavy_check_mark:  |   Bjorn Nelson & Mehul Patel| [MQTT Setup for Subscriber on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/6)
+| Sprint 4 |:heavy_check_mark:| Bjorn Nelson  & Mehul Patel| [Integration of systems and Communication between MQTT publisher and subscriber](https://github.com/cu-ecen-aeld/final-project-MehulCUB/issues/12)
 
 
 # Status Icons
