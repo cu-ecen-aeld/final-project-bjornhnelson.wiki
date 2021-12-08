@@ -21,6 +21,7 @@ We will use Buildroot as a target build system for the client board and Yocto as
 # Open Source Projects Used
 * [Raspberry Pi platform documentation](https://www.raspberrypi.com/documentation/)
 * [Paho MQTT Python library](https://www.eclipse.org/paho/index.php?page=clients/python/index.php)
+* [BME280 Sensor Interfacing using C on linux](https://github.com/fm4dd/pi-bme280)
 
 # Previously Discussed Content
 * Buildroot setup scripts from Assignment 5
