@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Bjorn's contribution to the AESD home security system final project
 
 # Video Outline
 See <TODO: insert link to video>
