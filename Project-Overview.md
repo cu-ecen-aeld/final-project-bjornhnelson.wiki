@@ -1,5 +1,5 @@
-# Overview
-## Home Security System Project Definition:
+# Home Security System
+## Project Definition:
 Buildroot and Yocto are tools that can build a Linux image for various types of embedded systems. We will be developing a home security system that captures photos and measures temperature, humidity, and pressure within a room. Data will be transferred from client to server using the MQTT protocol.
  
 ## Goals and Motivation:
