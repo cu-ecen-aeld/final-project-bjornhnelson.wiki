@@ -3,19 +3,17 @@
 Buildroot and Yocto are tools that can build a Linux image for various types of embedded systems. We will be developing a home security system that captures photos and measures temperature, humidity, and pressure within a room. Data will be transferred from client to server using the MQTT protocol.
  
 ## Goals and Motivation:
-The goal of the project is to implement client-server communication between two Raspberry Pi boards using MQTT. One raspberry pi will implement the integration of a camera module with some basic image processing functionality (adjustments to contrast, exposure, saturation, etc.)  Second raspberry Pi we will interface the BME280 sensor for real-time data.
-
-Motivation
-The motivation of the project is to interface device drivers using both Buildroot and Yocto, as well as explore communication using the MQTT protocol.
+The motivation of the project is to implement client-server communication between two Raspberry Pi boards using MQTT and interface device drivers using both Buildroot and Yocto. One Raspberry Pi will integrate a camera module with some basic image processing functionality. The other Raspberry Pi will interface a Logitech webcam and the BME280 sensor for real-time data on ambient conditions. The end goal is for the user to be able to see captured images and data in a visualization that updates in real-time at a desired frequency.
 
 ## Block Diagram
-![Block Diagram](https://github.com/cu-ecen-aeld/final-project-MehulCUB/blob/master/Project_files/AESD_Updated_Block_dia.png)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-MehulCUB/blob/master/Project_files/Final_Block_Diagram.png)
 
 # Target Build System
 We will use Buildroot as a target build system for the client board and Yocto as a target build system for the server board.
 
 # Hardware Platform
-* Raspberry Pi 3B & 4
+* Raspberry Pi 3B
+* Raspberry Pi 4
 * BME280 sensor
 * Raspberry Pi Camera Module V2
 * Logitech C270 webcam
