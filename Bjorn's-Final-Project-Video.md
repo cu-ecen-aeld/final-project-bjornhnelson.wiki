@@ -3,7 +3,7 @@
 This page provide's an overview of Bjorn's contribution to the AESD home security system final project
 
 # Video Outline
-See <TODO: insert link to video>
+See https://youtu.be/qL7xUJa4x3U
 
 The video demonstrates:
 * MQTT communication between client and server
